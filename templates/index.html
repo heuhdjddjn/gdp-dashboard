@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>الصناعة في العصر الحديث - برزنتيشن تفاعلي</title>
+    <link rel="stylesheet" href="../static/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <div class="presentation-container">
+        <!-- شريط التنقل -->
+        <nav class="navigation">
+            <div class="nav-controls">
+                <button id="prev-btn" class="nav-btn" onclick="previousSlide()">
+                    <i class="fas fa-chevron-right"></i>
+                    السابق
+                </button>
+                <span id="slide-counter" class="slide-counter">1 / 9</span>
+                <button id="next-btn" class="nav-btn" onclick="nextSlide()">
+                    التالي
+                    <i class="fas fa-chevron-left"></i>
+                </button>
+            </div>
+            <div class="presentation-controls">
+                <button class="control-btn" onclick="toggleFullscreen()">
+                    <i class="fas fa-expand"></i>
+                </button>
+                <button class="control-btn" onclick="resetPresentation()">
+                    <i class="fas fa-redo"></i>
+                </button>
+            </div>
+        </nav>
+
+        <!-- منطقة الشرائح -->
+        <main class="slide-container" id="slideContainer">
+            <!-- الشرائح ستُملأ بـ JavaScript -->
+        </main>
+
+        <!-- شريط التقدم -->
+        <div class="progress-bar">
+            <div class="progress-fill" id="progressFill"></div>
+        </div>
+    </div>
+
+    <script src="../static/script.js"></script>
+</body>
+</html>
